@@ -1,0 +1,2 @@
+# smart_journal
+daily
